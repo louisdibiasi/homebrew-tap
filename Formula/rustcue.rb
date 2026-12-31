@@ -1,25 +1,29 @@
 class Rustcue < Formula
   desc "Automatic language-agnostic subtitle synchronization"
   homepage "https://github.com/louisdibiasi/rustcue"
-  version "0.6.0"
+  version "0.7.0"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/louisdibiasi/rustcue/releases/download/v0.6.0/rustcue-v0.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "41bdfc648f5f32c8fcceea300f6af13c96b5edce91f74f87ad08c32805d3a9a1"
+      url "https://github.com/louisdibiasi/rustcue/releases/download/v0.7.0/rustcue-v0.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "f5f067fb2cc8038b5e613b0ba1dcebc9752439895dc7f7750fd9b13b3f662cef"
     end
     on_intel do
-      url "https://github.com/louisdibiasi/rustcue/releases/download/v0.6.0/rustcue-v0.6.0-x86_64-apple-darwin.tar.gz"
-      sha256 "5882226102679bb1a9f2bfcf368918a720e63af9f8d5f70f002403079ba1f9c3"
+      url "https://github.com/louisdibiasi/rustcue/releases/download/v0.7.0/rustcue-v0.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "16d6f7a6752a1889463b89684c73d8a6556ee781ad29343b23f2cf626af8c55b"
     end
   end
 
   on_linux do
-    depends_on arch: :x86_64
-
-    url "https://github.com/louisdibiasi/rustcue/releases/download/v0.6.0/rustcue-v0.6.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "c918492381ffba6371778d0dead2ccba147c3eaae84b46f16c4b7b6306ca0751"
+    on_arm do
+      url "https://github.com/louisdibiasi/rustcue/releases/download/v0.7.0/rustcue-v0.7.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6343622b83056253bf478259e43f1b289429a708b38332642c7e34e4d490b19d"
+    end
+    on_intel do
+      url "https://github.com/louisdibiasi/rustcue/releases/download/v0.7.0/rustcue-v0.7.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3b1056d87e82272331c27f6e2a28d8b9298714ab82866bce79ab1c977cd25ce0"
+    end
   end
 
   def install
